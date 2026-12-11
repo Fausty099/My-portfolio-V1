@@ -15,13 +15,6 @@ const EXPERIENCE = [
     details:
       "Onboarded trainee developers, coordinated technical assessments, mentored students, and built full-stack web applications using PHP, MySQL, HTML, and CSS.",
   },
-  {
-    period: "2026",
-    role: "AWS Cloud Training (University Edition)",
-    org: "AmaliTech",
-    details:
-      "Enrolled in cloud architecture and AWS engineering fundamentals focused on scalable data and application deployment.",
-  },
 ];
 
 const STACK = [
@@ -84,7 +77,7 @@ export default function AboutPage() {
           I&apos;m a Level 400 B.Sc. Data Science and Analytics student at Ghana
           Communication Technology University (GCTU) based in Accra, Ghana. My
           work sits at the intersection of FinTech data engineering, LLMOps
-          observability, and applied machine learning—turning messy, real-world
+          observability, and applied machine learning, turning messy real-world
           datasets into validated, production-minded pipelines.
         </p>
       </section>
@@ -93,7 +86,7 @@ export default function AboutPage() {
       <FadeIn>
         <section className="border-t border-[var(--color-border)] py-16">
           <h2 className="font-mono text-xs tracking-[0.2em] text-[var(--color-sharp)] uppercase">
-            Experience &amp; Training
+            Experience
           </h2>
 
           <div className="mt-10 divide-y divide-[var(--color-border)]">
@@ -162,12 +155,6 @@ export default function AboutPage() {
                 </span>{" "}
                 — Competitive machine learning including Financial Health
                 Prediction.
-              </li>
-              <li>
-                <span className="font-medium text-[var(--color-ink)]">
-                  Tekyeremapa Hackathon (2025)
-                </span>{" "}
-                — University of Ghana.
               </li>
             </ul>
           </div>
