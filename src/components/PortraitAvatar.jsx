@@ -1,4 +1,3 @@
-cat << 'EOF' > src/components/PortraitAvatar.jsx
 "use client";
 
 import { useState } from "react";
@@ -34,4 +33,3 @@ export default function PortraitAvatar() {
     </div>
   );
 }
-EOF

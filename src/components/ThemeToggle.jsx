@@ -1,4 +1,3 @@
-cat << 'EOF' > src/components/ThemeToggle.jsx
 "use client";
 
 import { useEffect, useState } from "react";
@@ -49,4 +48,3 @@ export default function ThemeToggle() {
     </button>
   );
 }
-EOF
