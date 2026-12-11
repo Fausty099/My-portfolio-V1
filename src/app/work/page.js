@@ -17,29 +17,29 @@ export default function WorkPage() {
 
   return (
     <PageTransition>
-      <section className="pb-12">
-        <p className="font-mono text-xs tracking-widest text-[var(--color-muted)] uppercase">
+      <section className="pb-14">
+        <p className="font-mono text-xs tracking-[0.2em] text-[var(--color-sharp)] uppercase">
           Archive
         </p>
-        <h1 className="mt-3 font-serif text-4xl text-[var(--color-ink)] sm:text-5xl">
+        <h1 className="mt-4 font-serif text-4xl leading-tight text-[var(--color-ink)] sm:text-5xl">
           Selected Work &amp; Case Studies
         </h1>
-        <p className="mt-4 max-w-xl text-sm leading-relaxed text-[var(--color-muted)]">
+        <p className="mt-5 max-w-2xl text-base leading-[1.8] text-[var(--color-muted)]">
           Production data pipelines, LLMOps observability, applied machine
           learning benchmarks, and full-stack software systems.
         </p>
 
         {/* Smooth Gliding Filter Tabs */}
-        <div className="mt-10 flex flex-wrap gap-2 border-b border-[var(--color-border)] pb-4">
+        <div className="mt-12 flex flex-wrap gap-3 border-b border-[var(--color-border)] pb-5">
           {CATEGORIES.map((category) => {
             const isActive = activeCategory === category;
             return (
               <button
                 key={category}
                 onClick={() => setActiveCategory(category)}
-                className={`relative px-4 py-1.5 text-xs tracking-wide transition-colors ${
+                className={`relative px-4 py-2 text-xs tracking-wider transition-colors ${
                   isActive
-                    ? "text-[var(--color-bg)]"
+                    ? "font-medium text-white"
                     : "text-[var(--color-muted)] hover:text-[var(--color-ink)]"
                 }`}
               >
@@ -47,7 +47,7 @@ export default function WorkPage() {
                   <motion.span
                     layoutId="work-filter-pill"
                     transition={{ type: "spring", stiffness: 400, damping: 32 }}
-                    className="absolute inset-0 -z-10 bg-[var(--color-ink)]"
+                    className="absolute inset-0 -z-10 bg-[var(--color-sharp)]"
                   />
                 )}
                 {category}
@@ -74,32 +74,32 @@ export default function WorkPage() {
             >
               <Link
                 href={`/work/${project.slug}`}
-                className="group flex flex-col justify-between gap-5 py-8 transition-colors hover:bg-[var(--color-surface)]/50 sm:flex-row sm:items-start sm:px-3"
+                className="group flex flex-col justify-between gap-6 py-10 transition-colors hover:bg-[var(--color-surface)]/60 sm:flex-row sm:items-start sm:px-4"
               >
-                <div className="max-w-2xl space-y-2">
-                  <div className="flex items-center gap-3 font-mono text-xs">
+                <div className="max-w-2xl space-y-3">
+                  <div className="flex items-center gap-3 font-mono text-xs tracking-wider">
                     <span className="text-[var(--color-muted)]">
                       {project.year}
                     </span>
                     <span className="text-[var(--color-border)]">/</span>
-                    <span className="text-[var(--color-accent)]">
+                    <span className="text-[var(--color-sharp)]">
                       {project.category}
                     </span>
                   </div>
 
-                  <h2 className="font-serif text-2xl text-[var(--color-ink)] transition-transform duration-300 group-hover:translate-x-1 sm:text-3xl">
+                  <h2 className="font-serif text-2xl leading-snug text-[var(--color-ink)] transition-transform duration-300 group-hover:translate-x-1.5 sm:text-3xl">
                     {project.title}
                   </h2>
 
-                  <p className="text-sm leading-relaxed text-[var(--color-muted)]">
+                  <p className="text-sm leading-[1.8] text-[var(--color-muted)]">
                     {project.summary}
                   </p>
 
-                  <div className="flex flex-wrap gap-2 pt-2">
+                  <div className="flex flex-wrap gap-2.5 pt-2">
                     {project.stack.map((tech) => (
                       <span
                         key={tech}
-                        className="border border-[var(--color-border)] px-2.5 py-0.5 font-mono text-[11px] text-[var(--color-muted)]"
+                        className="border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-1 font-mono text-[11px] text-[var(--color-muted)]"
                       >
                         {tech}
                       </span>
@@ -107,14 +107,14 @@ export default function WorkPage() {
                   </div>
                 </div>
 
-                <div className="flex shrink-0 items-center gap-3 pt-1">
-                  <span className="font-mono text-xs text-[var(--color-muted)]">
+                <div className="flex shrink-0 items-center gap-4 pt-1">
+                  <span className="border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-1 font-mono text-xs text-[var(--color-muted)]">
                     {project.metric}
                   </span>
                   <ArrowUpRight
                     size={18}
                     strokeWidth={1.5}
-                    className="text-[var(--color-muted)] transition-all duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[var(--color-ink)]"
+                    className="text-[var(--color-muted)] transition-all duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[var(--color-sharp)]"
                   />
                 </div>
               </Link>

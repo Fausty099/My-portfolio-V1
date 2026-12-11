@@ -71,16 +71,16 @@ export default function AboutPage() {
   return (
     <PageTransition>
       <section className="max-w-3xl pb-16">
-        <p className="font-mono text-xs tracking-widest text-[var(--color-muted)] uppercase">
+        <p className="font-mono text-xs tracking-[0.2em] text-[var(--color-sharp)] uppercase">
           About
         </p>
-        <h1 className="mt-3 font-serif text-4xl leading-tight text-[var(--color-ink)] sm:text-5xl">
+        <h1 className="mt-4 font-serif text-4xl leading-[1.2] text-[var(--color-ink)] sm:text-5xl">
           Data Science student, ML engineer in training, and{" "}
-          <span className="italic text-[var(--color-accent)]">
+          <span className="italic text-[var(--color-sharp)]">
             technical builder.
           </span>
         </h1>
-        <p className="mt-6 text-base leading-relaxed text-[var(--color-muted)]">
+        <p className="mt-6 text-base leading-[1.85] text-[var(--color-muted)]">
           I&apos;m a Level 400 B.Sc. Data Science and Analytics student at Ghana
           Communication Technology University (GCTU) based in Accra, Ghana. My
           work sits at the intersection of FinTech data engineering, LLMOps
@@ -91,28 +91,28 @@ export default function AboutPage() {
 
       {/* Experience */}
       <FadeIn>
-        <section className="border-t border-[var(--color-border)] py-14">
-          <h2 className="font-mono text-xs tracking-widest text-[var(--color-muted)] uppercase">
+        <section className="border-t border-[var(--color-border)] py-16">
+          <h2 className="font-mono text-xs tracking-[0.2em] text-[var(--color-sharp)] uppercase">
             Experience &amp; Training
           </h2>
 
-          <div className="mt-8 divide-y divide-[var(--color-border)]">
+          <div className="mt-10 divide-y divide-[var(--color-border)]">
             {EXPERIENCE.map((item) => (
               <div
                 key={`${item.role}-${item.org}`}
-                className="grid grid-cols-1 gap-3 py-6 md:grid-cols-12"
+                className="grid grid-cols-1 gap-4 py-8 md:grid-cols-12"
               >
-                <p className="font-mono text-xs text-[var(--color-muted)] md:col-span-3">
+                <p className="font-mono text-xs tracking-wider text-[var(--color-muted)] md:col-span-3">
                   {item.period}
                 </p>
                 <div className="md:col-span-9">
                   <h3 className="font-serif text-2xl text-[var(--color-ink)]">
                     {item.role}
                   </h3>
-                  <p className="mt-0.5 text-sm text-[var(--color-accent)]">
+                  <p className="mt-1 text-sm font-medium text-[var(--color-sharp)]">
                     {item.org}
                   </p>
-                  <p className="mt-3 text-sm leading-relaxed text-[var(--color-muted)]">
+                  <p className="mt-3.5 text-sm leading-[1.8] text-[var(--color-muted)]">
                     {item.details}
                   </p>
                 </div>
@@ -124,19 +124,19 @@ export default function AboutPage() {
 
       {/* Education & Hackathons */}
       <FadeIn>
-        <section className="grid grid-cols-1 gap-12 border-t border-[var(--color-border)] py-14 md:grid-cols-2">
+        <section className="grid grid-cols-1 gap-14 border-t border-[var(--color-border)] py-16 md:grid-cols-2">
           <div>
-            <h2 className="font-mono text-xs tracking-widest text-[var(--color-muted)] uppercase">
+            <h2 className="font-mono text-xs tracking-[0.2em] text-[var(--color-sharp)] uppercase">
               Education
             </h2>
-            <div className="mt-6">
+            <div className="mt-7">
               <h3 className="font-serif text-2xl text-[var(--color-ink)]">
                 B.Sc. Data Science &amp; Analytics
               </h3>
-              <p className="mt-1 text-sm text-[var(--color-accent)]">
+              <p className="mt-1.5 text-sm font-medium text-[var(--color-sharp)]">
                 Ghana Communication Technology University (GCTU)
               </p>
-              <p className="mt-3 text-sm leading-relaxed text-[var(--color-muted)]">
+              <p className="mt-4 text-sm leading-[1.8] text-[var(--color-muted)]">
                 Coursework in Machine Learning, Data Structures &amp;
                 Algorithms, Statistical Modeling, Database Systems (SQL), Python
                 OOP, and Data Visualization.
@@ -145,26 +145,26 @@ export default function AboutPage() {
           </div>
 
           <div>
-            <h2 className="font-mono text-xs tracking-widest text-[var(--color-muted)] uppercase">
+            <h2 className="font-mono text-xs tracking-[0.2em] text-[var(--color-sharp)] uppercase">
               Hackathons &amp; Competitions
             </h2>
-            <ul className="mt-6 space-y-4 text-sm text-[var(--color-muted)]">
+            <ul className="mt-7 space-y-5 text-sm leading-[1.75] text-[var(--color-muted)]">
               <li>
-                <span className="text-[var(--color-ink)]">
+                <span className="font-medium text-[var(--color-ink)]">
                   NASA Space Apps Challenge Accra (2026)
                 </span>{" "}
                 — Evaluated microgravity combustion research using RAG and LLM
                 tooling.
               </li>
               <li>
-                <span className="text-[var(--color-ink)]">
+                <span className="font-medium text-[var(--color-ink)]">
                   Zindi ML Competitions
                 </span>{" "}
                 — Competitive machine learning including Financial Health
                 Prediction.
               </li>
               <li>
-                <span className="text-[var(--color-ink)]">
+                <span className="font-medium text-[var(--color-ink)]">
                   Tekyeremapa Hackathon (2025)
                 </span>{" "}
                 — University of Ghana.
@@ -176,21 +176,21 @@ export default function AboutPage() {
 
       {/* Technical Stack */}
       <FadeIn>
-        <section className="border-t border-[var(--color-border)] pt-14">
-          <h2 className="font-mono text-xs tracking-widest text-[var(--color-muted)] uppercase">
+        <section className="border-t border-[var(--color-border)] pt-16">
+          <h2 className="font-mono text-xs tracking-[0.2em] text-[var(--color-sharp)] uppercase">
             Technical Stack
           </h2>
-          <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-3">
+          <div className="mt-10 grid grid-cols-1 gap-10 md:grid-cols-3">
             {STACK.map((group) => (
               <div key={group.group}>
                 <h3 className="font-serif text-xl text-[var(--color-ink)]">
                   {group.group}
                 </h3>
-                <div className="mt-4 flex flex-wrap gap-2">
+                <div className="mt-5 flex flex-wrap gap-2.5">
                   {group.items.map((item) => (
                     <span
                       key={item}
-                      className="border border-[var(--color-border)] bg-[var(--color-surface)] px-2.5 py-1 font-mono text-xs text-[var(--color-muted)]"
+                      className="border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-1.5 font-mono text-xs text-[var(--color-muted)]"
                     >
                       {item}
                     </span>
