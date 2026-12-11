@@ -14,6 +14,14 @@ export default function Footer() {
           >
             GitHub
           </a>
+          <a
+            href="https://www.linkedin.com/in/faustina-afriyie/"
+            target="_blank"
+            rel="noreferrer"
+            className="transition-colors hover:text-[var(--color-sharp)]"
+          >
+            LinkedIn
+          </a>
           <Link href="/work" className="transition-colors hover:text-[var(--color-sharp)]">
             Work
           </Link>

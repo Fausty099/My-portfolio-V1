@@ -4,7 +4,7 @@ import { useState } from "react";
 import { ArrowUpRight, Check, Copy } from "lucide-react";
 import { PageTransition } from "@/components/Motion";
 
-const EMAIL = "your.email@example.com"; // Replace with your actual email
+const EMAIL = "afriyie.faustinaafia@gmail.com";
 
 export default function ContactPage() {
   const [copied, setCopied] = useState(false);
@@ -35,14 +35,14 @@ export default function ContactPage() {
 
         <div className="mt-14 divide-y divide-[var(--color-border)] border-y border-[var(--color-border)]">
           {/* Email Row with Copy */}
-          <div className="flex items-center justify-between py-8">
+          <div className="flex flex-wrap items-center justify-between gap-4 py-8">
             <div>
               <p className="font-mono text-xs tracking-wider text-[var(--color-sharp)] uppercase">
                 Email
               </p>
               <a
                 href={`mailto:${EMAIL}`}
-                className="mt-1.5 block font-serif text-2xl text-[var(--color-ink)] transition-colors hover:text-[var(--color-sharp)]"
+                className="mt-1.5 block font-serif text-xl text-[var(--color-ink)] transition-colors hover:text-[var(--color-sharp)] sm:text-2xl"
               >
                 {EMAIL}
               </a>
@@ -76,7 +76,7 @@ export default function ContactPage() {
               <p className="font-mono text-xs tracking-wider text-[var(--color-sharp)] uppercase">
                 GitHub
               </p>
-              <p className="mt-1.5 font-serif text-2xl text-[var(--color-ink)]">
+              <p className="mt-1.5 font-serif text-xl text-[var(--color-ink)] sm:text-2xl">
                 github.com/Fausty099
               </p>
             </div>
@@ -89,7 +89,7 @@ export default function ContactPage() {
 
           {/* LinkedIn */}
           <a
-            href="https://linkedin.com"
+            href="https://www.linkedin.com/in/faustina-afriyie/"
             target="_blank"
             rel="noreferrer"
             className="group flex items-center justify-between py-8"
@@ -98,8 +98,8 @@ export default function ContactPage() {
               <p className="font-mono text-xs tracking-wider text-[var(--color-sharp)] uppercase">
                 LinkedIn
               </p>
-              <p className="mt-1.5 font-serif text-2xl text-[var(--color-ink)]">
-                Faustina Afua Afriyie
+              <p className="mt-1.5 font-serif text-xl text-[var(--color-ink)] sm:text-2xl">
+                linkedin.com/in/faustina-afriyie
               </p>
             </div>
             <ArrowUpRight
