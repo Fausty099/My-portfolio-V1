@@ -13,7 +13,7 @@
   --color-ink: #F2EFE9;
   --color-muted: #A19C92;
   --color-accent: #E2DDD2;
-  --color-sharp: #E05A47;
+  --color-sharp: #43BFA0;
 }
 
 :root.light {
@@ -23,7 +23,7 @@
   --color-ink: #141413;
   --color-muted: #5C5852;
   --color-accent: #2C2B29;
-  --color-sharp: #C83E2B;
+  --color-sharp: #1F8A70;
 }
 
 html {
@@ -48,5 +48,5 @@ body {
 
 ::selection {
   background-color: var(--color-sharp);
-  color: #FAF8F5;
+  color: #111110;
 }
