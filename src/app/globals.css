@@ -1,16 +1,29 @@
 @import "tailwindcss";
 
 @theme inline {
-  --font-serif: var(--font-instrument-serif), Georgia, serif;
+  --font-serif: var(--font-newsreader), Georgia, serif;
   --font-sans: var(--font-inter), system-ui, sans-serif;
   --font-mono: var(--font-jetbrains-mono), monospace;
+}
 
-  --color-bg: #121211;
-  --color-surface: #1A1A18;
+:root {
+  --color-bg: #111110;
+  --color-surface: #191917;
   --color-border: #2A2A27;
-  --color-ink: #EAE6DF;
-  --color-muted: #9A958C;
-  --color-accent: #D6CFC2;
+  --color-ink: #F2EFE9;
+  --color-muted: #A19C92;
+  --color-accent: #E2DDD2;
+  --color-sharp: #E05A47;
+}
+
+:root.light {
+  --color-bg: #FAF8F5;
+  --color-surface: #F0EDE6;
+  --color-border: #DDD7CC;
+  --color-ink: #141413;
+  --color-muted: #5C5852;
+  --color-accent: #2C2B29;
+  --color-sharp: #C83E2B;
 }
 
 html {
@@ -23,11 +36,17 @@ body {
   background-color: var(--color-bg);
   color: var(--color-ink);
   font-family: var(--font-sans);
+  line-height: 1.75;
+  transition: background-color 0.25s ease, color 0.25s ease;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
+.font-serif {
+  word-spacing: 0.05em;
+}
+
 ::selection {
-  background-color: #EAE6DF;
-  color: #121211;
+  background-color: var(--color-sharp);
+  color: #FAF8F5;
 }
