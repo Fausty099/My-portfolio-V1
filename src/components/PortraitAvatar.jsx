@@ -26,10 +26,6 @@ export default function PortraitAvatar() {
           </div>
         )}
       </div>
-      <span
-        aria-hidden="true"
-        className="absolute right-4 bottom-4 h-3.5 w-3.5 rounded-full border-2 border-[var(--color-bg)] bg-[var(--color-sharp)]"
-      />
     </div>
   );
 }

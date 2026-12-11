@@ -12,8 +12,7 @@ export default function HomePage() {
       {/* Hero Section */}
       <section className="grid grid-cols-1 items-center gap-14 pb-24 md:grid-cols-12">
         <div className="md:col-span-8">
-          <div className="mb-6 inline-flex items-center gap-2.5 border border-[var(--color-border)] bg-[var(--color-surface)] px-3.5 py-1.5">
-            <span className="h-1.5 w-1.5 rounded-full bg-[var(--color-sharp)]" />
+          <div className="mb-6 inline-block border border-[var(--color-border)] bg-[var(--color-surface)] px-3.5 py-1.5">
             <p className="font-mono text-xs tracking-[0.18em] text-[var(--color-muted)] uppercase">
               Data Science · Machine Learning · LLMOps
             </p>
@@ -28,7 +27,7 @@ export default function HomePage() {
           </h1>
 
           <p className="mt-7 max-w-2xl text-base leading-[1.8] text-[var(--color-muted)]">
-            I&apos;m Faustina Afua Afriyie — a Data Science &amp; Analytics
+            I&apos;m Faustina Afua Afriyie, a Data Science &amp; Analytics
             undergraduate and Technical Project Manager based in Accra, Ghana.
             My work focuses on FinTech data engineering, LLMOps telemetry, and
             interpretable machine learning.
@@ -37,7 +36,7 @@ export default function HomePage() {
           <div className="mt-10 flex flex-wrap items-center gap-7">
             <Link
               href="/work"
-              className="group inline-flex items-center gap-2.5 border border-[var(--color-ink)] bg-[var(--color-ink)] px-6 py-3 text-sm font-medium tracking-wide text-[var(--color-bg)] transition-colors hover:border-[var(--color-sharp)] hover:bg-[var(--color-sharp)] hover:text-white"
+              className="group inline-flex items-center gap-2.5 border border-[var(--color-ink)] bg-[var(--color-ink)] px-6 py-3 text-sm font-medium tracking-wide text-[var(--color-bg)] transition-colors hover:border-[var(--color-sharp)] hover:bg-[var(--color-sharp)] hover:text-[#111110]"
             >
               Explore Work
               <ArrowRight
@@ -104,7 +103,7 @@ export default function HomePage() {
                     {project.title}
                   </h3>
 
-                  <p className="max-w-2xl text-sm leading-[1.75] text-[var(--color-muted)]">
+                  <p className="max-w-2xl text-sm leading-[1.8] text-[var(--color-muted)]">
                     {project.summary}
                   </p>
                 </div>

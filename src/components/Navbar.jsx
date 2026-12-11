@@ -28,9 +28,8 @@ export default function Navbar() {
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5 sm:px-10">
         <Link
           href="/"
-          className="flex items-center gap-2.5 font-serif text-xl tracking-normal text-[var(--color-ink)] transition-opacity hover:opacity-80"
+          className="font-serif text-xl tracking-normal text-[var(--color-ink)] transition-opacity hover:opacity-80"
         >
-          <span className="h-2 w-2 rounded-full bg-[var(--color-sharp)]" />
           Faustina Afriyie
         </Link>
 
